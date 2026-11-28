@@ -1,0 +1,126 @@
+.pm {
+    background: #0a2540;
+    color: #fff;
+    border-radius: 10px;
+    padding: 14px;
+}
+
+.pm small {
+    opacity: .7;
+}
+
+.pay-methods {
+    display: grid;
+    gap: 10px;
+    margin: 14px 0;
+}
+
+.pay-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 2px solid var(--br);
+    border-radius: 10px;
+    padding: 13px;
+    cursor: pointer;
+    background: var(--sf);
+}
+
+.pay-option:has(input:checked) {
+    border-color: var(--ac);
+    background: var(--ac2);
+}
+
+.pay-option input {
+    accent-color: var(--ac);
+}
+
+.pay-option strong {
+    display: block;
+}
+
+.pay-option small {
+    color: var(--mu);
+}
+
+.pay-field {
+    margin: 12px 0;
+}
+
+.pay-field label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+    color: var(--mu);
+}
+
+.pay-field input,
+.pay-field select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--br);
+    background: var(--sf);
+    color: var(--tx);
+    border-radius: 8px;
+}
+
+.pay-card-row {
+    display: flex;
+    gap: 10px;
+}
+
+.pay-card-row > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.pay-summary {
+    background: var(--ac2);
+    border-radius: 10px;
+    padding: 14px;
+    margin: 14px 0;
+}
+
+.pay-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.pay-actions .btn:last-child {
+    flex: 1;
+}
+
+.pay-error {
+    color: #ef4444;
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+.pay-processing {
+    text-align: center;
+    padding: 35px 0;
+}
+
+.pay-spinner {
+    width: 46px;
+    height: 46px;
+    border: 5px solid var(--br);
+    border-top-color: var(--ac);
+    border-radius: 50%;
+    animation: pay-spin .8s linear infinite;
+    margin: 0 auto 18px;
+}
+
+@keyframes pay-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.pay-demo {
+    text-align: center;
+    color: var(--mu);
+    font-size: 12px;
+    margin-top: 12px;
+}

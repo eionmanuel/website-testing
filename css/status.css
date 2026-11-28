@@ -1,0 +1,13 @@
+.note {
+    font-size: 12px;
+    color: var(--mu);
+}
+
+.ok {
+    color: var(--ok);
+    font-weight: 600;
+}
+
+ul.o li {
+    margin-bottom: 6px;
+}

@@ -1,0 +1,26 @@
+.opt {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    border: 1px solid var(--br);
+    border-radius: 10px;
+    padding: 9px;
+    cursor: pointer;
+}
+
+.steps {
+    display: flex;
+    gap: 4px;
+    margin: 8px 0;
+}
+
+.st {
+    flex: 1;
+    height: 6px;
+    border-radius: 3px;
+    background: var(--br);
+}
+
+.st.d {
+    background: var(--ok);
+}
