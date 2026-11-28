@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNeeds</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/shop.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="stylesheet" href="css/status.css">
+    <link rel="stylesheet" href="css/payment.css">
+    <link rel="stylesheet" href="css/confirmation.css">
+    <script defer src="js/shared.js"></script>
+    <script defer src="js/navigation.js"></script>
+    <script defer src="js/login.js"></script>
+    <script defer src="js/shop.js"></script>
+    <script defer src="js/cart.js"></script>
+    <script defer src="js/checkout.js"></script>
+    <script defer src="js/payment.js"></script>
+    <script defer src="js/confirmation.js"></script>
+    <script defer src="js/orders.js"></script>
+    <script defer src="js/app.js"></script>
+</head>
+<body>
+    <header>
+        <span class="logo">UNeeds</span>
+        <nav aria-label="Main navigation">
+            <button class="tab on" data-v="shop" type="button">Shop</button>
+            <button class="tab" data-v="orders" type="button">My Orders</button>
+            <button class="tab" data-v="about" type="button">About</button>
+        </nav>
+        <span id="who">Guest</span>
+        <button class="btn" id="cartBtn" type="button">🛒 Cart (0)</button>
+    </header>
+
+    <main>
+        <section id="v-shop">
+            <div class="hero">
+                <h1>UNeeds Campus Shop</h1>
+                <p>Find school supplies, books, uniforms, and department essentials.</p>
+            </div>
+            <div class="bar">
+                <input type="search" id="q" placeholder="Search products" aria-label="Search products">
+                <select id="cat" aria-label="Product category"></select>
+            </div>
+            <div class="chips" id="chips"></div>
+            <div class="grid" id="grid"></div>
+        </section>
+
+        <section id="v-orders" hidden>
+            <h1>My Orders</h1>
+            <div id="olist"></div>
+        </section>
+
+        <section id="v-about" hidden>
+            <h1>About UNeeds</h1>
+            <div class="box">
+                <p>UNeeds is a demo campus shop for school essentials.</p>
+                <p>Students can browse products, choose campus pickup or local delivery, and try a simulated payment.</p>
+            </div>
+        </section>
+    </main>
+
+    <dialog id="login" aria-labelledby="login-title">
+        <h2 id="login-title">Student Login</h2>
+        <div class="f">
+            <label for="sn">Student Number</label>
+            <input id="sn" type="text" autofocus>
+            <label for="dept">Department</label>
+            <select id="dept"></select>
+            <button class="btn" id="go" type="button">Continue</button>
+        </div>
+    </dialog>
+
+    <dialog id="cartD" aria-labelledby="cart-title">
+        <h2 id="cart-title">Shopping Cart</h2>
+        <div id="clines"></div>
+        <div class="row">
+            <b>Subtotal</b>
+            <b id="sub"></b>
+        </div>
+        <div class="pay-actions">
+            <button class="btn g" id="cc" type="button">Close</button>
+            <button class="btn" id="co" type="button">Checkout</button>
+        </div>
+    </dialog>
+
+    <dialog id="chk" aria-label="Checkout">
+        <div id="chkb"></div>
+    </dialog>
+</body>
+</html>
