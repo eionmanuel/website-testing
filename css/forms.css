@@ -1,0 +1,27 @@
+dialog {
+    border: 1px solid var(--br);
+    border-radius: 14px;
+    background: var(--sf);
+    color: var(--tx);
+    width: min(460px, 94vw);
+    padding: 20px;
+}
+
+dialog::backdrop {
+    background: #0008;
+}
+
+.f {
+    display: grid;
+    gap: 8px;
+}
+
+.f label {
+    font-size: 13px;
+    color: var(--mu);
+}
+
+.f input,
+.f select {
+    width: 100%;
+}

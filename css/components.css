@@ -1,0 +1,16 @@
+.box {
+    background: var(--sf);
+    border: 1px solid var(--br);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--br);
+}

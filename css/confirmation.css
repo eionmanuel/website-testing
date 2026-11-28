@@ -1,0 +1,17 @@
+.pay-success {
+    text-align: center;
+    padding: 16px 0;
+}
+
+.pay-success-icon {
+    font-size: 54px;
+    color: var(--ok);
+}
+
+.pay-receipt {
+    border: 1px dashed var(--br);
+    border-radius: 10px;
+    padding: 14px;
+    margin: 18px 0;
+    text-align: left;
+}
