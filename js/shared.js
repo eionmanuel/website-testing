@@ -32,7 +32,7 @@ const STORE_KEY = "uneeds_demo_v1";
 
 function loadStore() {
   try {
-    return JSON.parse(localStorage.getItem(STORE_KEY)) || {};
+    return JSON.parse(sessionStorage.getItem(STORE_KEY)) || {};
   } catch {
     return {};
   }
@@ -47,7 +47,7 @@ let activeDept = "All";
 let checkout = null;
 
 function save() {
-  localStorage.setItem(STORE_KEY, JSON.stringify({
+  sessionStorage.setItem(STORE_KEY, JSON.stringify({
     student, cart, orders
   }));
 }
@@ -61,16 +61,16 @@ function money(value) {
 
 function escapeHTML(value) {
   return String(value).replace(/[&<>"']/g, char => ({
-    "&":"&amp;",
-    "<":"&lt;",
-    ">":"&gt;",
-    '"':"&quot;",
-    "'":"&#39;"
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
   })[char]);
 }
 
 function productById(id) {
-  return products.find(p => p.id === Number(id));
+  return products.find(product => product.id === Number(id));
 }
 
 function reservedQuantity(id) {
@@ -78,16 +78,17 @@ function reservedQuantity(id) {
 }
 
 function cartTotal() {
-  return cart.reduce((sum,item) => {
+  return cart.reduce((sum, item) => {
     const product = productById(item.id);
     return sum + (product ? product.price * item.qty : 0);
   }, 0);
 }
 
 function availableStock(product) {
-  const sold = orders.reduce((sum,order) => {
+  const sold = orders.reduce((sum, order) => {
     if (order.status === "Cancelled") return sum;
-    const item = order.items.find(i => i.id === product.id);
+
+    const item = order.items.find(item => item.id === product.id);
     return sum + (item?.qty || 0);
   }, 0);
 
